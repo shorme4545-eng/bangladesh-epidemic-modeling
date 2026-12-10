@@ -23,11 +23,10 @@ Python, pandas, NumPy, SciPy, SymPy, Matplotlib, Google Colab
 - **Stability:** disease-free equilibria are unstable when s > 1/R0 = 0.52; the analytic peak (184,166) matches the simulated peak (184,163).
 
 ## Figures
-![Daily cases](images/eda_cases.png)
-![SIR fit](images/sir_fit.png)
-![Convergence](images/convergence.png)
-![Phase portrait](images/phase_portrait.png)
-
+![Daily cases](eda_cases.png)
+![SIR fit](sir_fit.png)
+![Convergence](convergence.png)
+![Phase portrait](phase_portrait.png)
 ## Limitations
 - R0 is an effective value for this wave, not the intrinsic R0 of Omicron.
 - N_eff is far below the true population because reported cases undercount infections.
