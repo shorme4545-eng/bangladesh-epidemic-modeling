@@ -37,4 +37,4 @@ Python, pandas, NumPy, SciPy, SymPy, Matplotlib, Google Colab
 Parameter confidence intervals, SEIR model, and dengue transmission modeling for Bangladesh.
 
 ## Files
-- `Untitled0.ipynb`: full analysis (data cleaning, SIR fit, Euler vs RK4, stability analysis)
+- `bangladesh_epidemic_modeling.ipynb`: full analysis (data cleaning, SIR fit, Euler vs RK4, stability analysis)
