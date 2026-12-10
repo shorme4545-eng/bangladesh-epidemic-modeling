@@ -1,4 +1,4 @@
-# Bangladesh Epidemic Modeling: Data Analysis and SIR Model
+bangladesh_epidemic_modeling.ipynb
 
 Data analysis and mathematical modeling of the **Omicron wave (Jan-Mar 2022) in Bangladesh**, combining
 data cleaning, SIR model fitting, numerical methods and dynamical systems analysis.
