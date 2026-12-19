@@ -37,3 +37,12 @@ Parameter confidence intervals, SEIR model, and dengue transmission modeling for
 
 ## Files
 - `bangladesh_epidemic_modeling.ipynb`: full analysis (data cleaning, SIR fit, Euler vs RK4, stability analysis)
+
+## Author
+
+**Santa Islam Shorme**
+BSc Mathematics student, National University, Bangladesh
+
+- 💼 LinkedIn: [santa-islam-shorme](https://www.linkedin.com/in/santa-islam-shorme)
+- 🌐 Portfolio: [santaislam.web.app](https://santaislam.web.app)
+- 📊 Kaggle: [santaislamshorme](https://www.kaggle.com/santaislamshorme)
